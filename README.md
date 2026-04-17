@@ -23,11 +23,7 @@ currently_building: "Something awesome (secret for now 🤫)"
 learning: ["Rust", "Machine Learning", "whatever's trending"]
 ask_me_about: ["web dev", "APIs", "coffee brewing methods"]
 fun_fact: "I once debugged for 6 hours... it was a missing semicolon."
-
-<details>
-<summary><strong>GitHub Profile Stats 💻</strong></summary>
-
-
+```
 <div align="center">
 <a href="https://github.com/anuraghazra/github-readme-stats">
 <img alt="Carkappa's Github Stats" src="https://github-readme-stats.vercel.app/api?username=Carkappa&show_icons=true&count_private=true&theme=default&hide_border=true&bg_color=fff&title_color=00E676&icon_color=00E676" height="192px"/>
@@ -36,4 +32,3 @@ fun_fact: "I once debugged for 6 hours... it was a missing semicolon."
 <img alt="Carkappa's Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs?username=Carkappa&langs_count=8&layout=compact&theme=default&hide_border=true&bg_color=fff&title_color=000&icon_color=000&hide=Jupyter%20Notebook" height="192px"/>
 </a>
 </div>
-</details>
